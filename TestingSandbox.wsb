@@ -1,0 +1,16 @@
+<Configuration>
+  <Networking>Enable</Networking>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\Sandbox\Read</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\Read</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>C:\Sandbox\Write</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\Write</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+</Configuration>
+
